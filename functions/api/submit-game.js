@@ -1,7 +1,7 @@
 // 解析模型：Haiku 4.5 讀手機拍電視的九列打擊表會整列錯位（同一組截圖上傳四次、錯的格子都一樣），
-// 2026-09-25 起改用 Sonnet 5，並靠 validateMlbTables 的硬性對帳把讀錯的擋下來（讀不準頂多重傳，不會寫錯資料）。
+// 2026-09-25 起改用 Sonnet 5（2026-12-26 換成 Sonnet 5.6），並靠 validateMlbTables 的硬性對帳把讀錯的擋下來（讀不準頂多重傳，不會寫錯資料）。
 // 注意 thinking / output_config 兩個參數 Haiku 不支援，改回 Haiku 要一併拿掉。
-const PARSE_MODEL = 'claude-sonnet-5'
+const PARSE_MODEL = 'claude-sonnet-5-6'
 
 // 數字欄位統一轉整數（模型偶爾回字串、缺欄位當 0）
 const toInt = v => { const n = typeof v === 'number' ? v : parseInt(v); return isNaN(n) ? 0 : n }
