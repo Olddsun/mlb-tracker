@@ -646,6 +646,7 @@ function compareCard() {
     { lab: '場均得分', val: per('runs'), dp: 1 },
     { lab: '場均失分', val: per('ra'), dp: 1, lowerBetter: true },
     { lab: '場均全壘打', val: per('hr'), dp: 1 },
+    { lab: '場均三振（投手）', val: per('so'), dp: 1 },
     { lab: '團隊 ERA', val: p => t[p].outs > 0 ? t[p].er * 27 / t[p].outs : null, dp: 2, lowerBetter: true },
   ]);
 }
